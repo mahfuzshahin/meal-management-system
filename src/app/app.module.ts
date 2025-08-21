@@ -17,6 +17,9 @@ import {NgSelectModule} from "@ng-select/ng-select";
 import {ToastrModule} from "ngx-toastr";
 import {NgxPaginationModule} from "ngx-pagination";
 import { MessInformationComponent } from './mess-information/mess-information.component';
+import { ItemComponent } from './item/item.component';
+import { UnitComponent } from './unit/unit.component';
+import { MealTypeComponent } from './meal-type/meal-type.component';
 
 @NgModule({
   declarations: [
@@ -26,7 +29,10 @@ import { MessInformationComponent } from './mess-information/mess-information.co
     HeaderComponent,
     NavComponent,
     DashboardComponent,
-    MessInformationComponent
+    MessInformationComponent,
+    ItemComponent,
+    UnitComponent,
+    MealTypeComponent
   ],
   imports: [
     BrowserModule,
